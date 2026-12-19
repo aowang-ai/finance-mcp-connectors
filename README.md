@@ -1,5 +1,7 @@
 # Finance MCP connectors
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aowang-ai-finance-mcp-connectors-8c3fbfc4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aowang-ai-finance-mcp-connectors-8c3fbfc4)
+
 Connector definitions for [Finance MCP](https://finance-mcp.com): how each source is called, what it accepts, and what it returns.
 
 This repo is the connector layer. Agents use the hosted server. Adding a source is a pull request.
